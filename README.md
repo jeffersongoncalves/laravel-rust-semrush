@@ -2,6 +2,10 @@
 
 # Laravel Rust Semrush
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-semrush?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-semrush/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-semrush/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-semrush/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-semrush?style=flat-square)](LICENSE.md)
+
 Semrush Analytics API client for [Laravel for Rust](https://laravel.com/rust). It covers:
 
 - domain reports: overview, organic keywords, competitors;
