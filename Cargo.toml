@@ -1,5 +1,5 @@
 [package]
-name = "laravel-rust-semrush"
+name = "jeffersongoncalves-laravel-rust-semrush"
 version = "0.2.0"
 edition = "2024"
 rust-version = "1.99"
@@ -7,6 +7,9 @@ description = "Semrush Analytics API client for Laravel for Rust: domain, keywor
 license = "MIT"
 repository = "https://github.com/jeffersongoncalves/laravel-rust-semrush"
 keywords = ["laravel", "semrush", "seo", "keywords", "api-client"]
+
+[lib]
+name = "laravel_rust_semrush"
 
 [dependencies]
 laravel-rust = { version = "0.2.0", default-features = false }

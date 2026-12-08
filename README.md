@@ -24,7 +24,7 @@ Rust port of [jeffersongoncalves/laravel-semrush](https://github.com/jeffersongo
 
 ```toml
 [dependencies]
-laravel-rust-semrush = "0.2"
+jeffersongoncalves-laravel-rust-semrush = "0.2"
 ```
 
 ```rust
