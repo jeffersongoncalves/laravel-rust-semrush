@@ -12,7 +12,7 @@ keywords = ["laravel", "semrush", "seo", "keywords", "api-client"]
 name = "laravel_rust_semrush"
 
 [dependencies]
-laravel-rust = { version = "0.2.0", default-features = false }
+laravel-rust = { version = "0.3.0", default-features = false }
 
 [dev-dependencies]
 tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
